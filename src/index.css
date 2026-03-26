@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-handwriting: "ZCOOL KuaiLe", cursive;
+  
+  --color-hero-green: #3D5A4B;
+  --color-hero-accent: #E2E8CE;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-zinc-900 bg-zinc-50;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+}
+
+@keyframes waterFlow {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-water-flow {
+  background: linear-gradient(
+    -45deg,
+    #ffffff 0%,
+    #ffffff 30%,
+    #a8d0e6 50%,
+    #81985f 70%,
+    #ffffff 100%
+  );
+  background-size: 400% 400%;
+  animation: waterFlow 12s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
